@@ -73,7 +73,7 @@ September 2017 - January 2019
 
 - [Creating API documentation](https://www.linkedin.com/learning/certificates/1b2d9dcfa31251b76a4f0bfca297fe83a6d6e74506e1e897399fcac33118506e?trk=share_certificate)
 - [Creating Technical Documentation with GitHub](https://www.linkedin.com/learning/certificates/8bfc6a6a99332680d901f5491f1c121a9d072dd72681a06b07d27cdfcc181b25?trk=share_certificate)
-- [Documentation tools with Docs as Code]([https://www.linkedin.com/learning/certificates/6d92e6c41a18e88da0c44702dbd99fa1b26ba5d74a3357ed35ec9558c160e820?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3B8kVN9DXxTd63%2Ft6XPy1MrA%3D%3D](https://drive.google.com/file/d/1E2P5B_B5NnCnezEiSpQ-ptWkHgT0uXJI/view))
+- [Documentation tools with Docs as Code](https://drive.google.com/file/d/1E2P5B_B5NnCnezEiSpQ-ptWkHgT0uXJI/view))
 - [Technical Writing: Quick Start Guides](https://www.linkedin.com/learning/certificates/6d92e6c41a18e88da0c44702dbd99fa1b26ba5d74a3357ed35ec9558c160e820?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3B8kVN9DXxTd63%2Ft6XPy1MrA%3D%3D)
 - [E-learning Essentials: Instructional Design](https://www.linkedin.com/learning/certificates/99985477ff0ecbaf1f8553324241d509e4ca23afeeb06c1c7392f559a328a303)
 
