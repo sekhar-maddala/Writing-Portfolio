@@ -99,7 +99,7 @@ September 2017 - January 2019
 - SOPs, operational playbooks, quality control forms, and documentation checklists.
 - Work-estimation templates and quality scoring mechanisms.
 - Video assembly manuals and supporting instructional content.
-  - Received Client appreciation for delivering high-quality video content under tight deadlines with zero compromise 
+   - Received Client appreciation for delivering high-quality video content under tight deadlines with zero compromise 
 on production value.
 
 ### Git-based Documentation
