@@ -51,7 +51,7 @@ extra:
 nav:
   - Home: index.md
   - About: about.md
-  - "User Documentation": portfolio.md
+  - "Portfolio": portfolio.md
   - "Curriculum Vitae": cv.md
 
 markdown_extensions:
