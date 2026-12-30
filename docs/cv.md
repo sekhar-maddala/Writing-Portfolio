@@ -22,6 +22,7 @@ Technical Writer with 9+ years of combined experience in technical and SEO conte
 
 ### Cognizant Technology Solutions (CTS) 
 **Technical Writer (SME)  - Google Client**
+
 July 2021 – October 2026
 
 - Created and maintained end-to-end documentation for Google Street View hardware, software, and imagery collection operations.
@@ -36,6 +37,7 @@ July 2021 – October 2026
   
 ### IndiaShopps 
 **SEO Content Writer**
+
 August 2019 - June 2021
 
 - Developed SEO-focused e-commerce content, including product descriptions, category pages, buying guides, blogs and landing pages.
@@ -45,15 +47,17 @@ August 2019 - June 2021
 
 ### Paraminfo  
 **SEO Content Writer**
+
 February 2019 - July 2019
 
-- Created website content, blogs and marketing copy for [piHappiness](http://www.pihappiness.com) and [piLOBI](http://www.pilobi.com).
+- Created website content, blogs, and marketing copy for [piHappiness](http://www.pihappiness.com) and [piLOBI](http://www.pilobi.com).
 - Developed content covering mobile application development, website development, and digital marketing.
 - Collaborated with engineering, product, QA, training, and support teams to ensure technical accuracy.
 
 
 ### MySmartPrice (acquired by 91mobiles)   
 **SEO Content Writer**
+
 September 2017 - January 2019
 
 - Developed e-commerce content for product listings, category pages, and other website sections.
