@@ -1,17 +1,16 @@
 # SRSC Sekhar Maddala
 ## Technical/SEO Content Writer
 
-## CAREER SUMMARY
+## PROFESSIONAL SUMMARY
 
-Technical/SEO Content Writer with 9+ years of experience in creating scalable technical content for software products, help centers, and operational workflows across software, e-commerce, and infotainment industries. Expertise in designing end-to-end customer-focused documentation experiences, including web help content, SOPs, technical manuals, learning materials, and product guidance. Experienced in structured authoring environments using DITA/XML, docs-as-code methodologies, and Agile workflows. Proven ability to collaborate with Product, Engineering, UX, and cross-functional teams to deliver accurate, launch-ready content. Strong academic foundation in Biotechnology, with the ability to research and translate complex scientific and healthcare concepts into clear, accurate, audience-focused technical content and documentation. Skilled in transforming complex technical concepts into clear, reusable, and user-friendly documentation while continuously improving content quality through feedback, process optimization, and evolving content systems.
+Technical Writer with 9+ years of combined experience in technical and SEO content writing, including 5+ years supporting Google's documentation operations through Cognizant. Experienced in creating and maintaining technical help content, user guides, SOPs, product specifications, operational playbooks, and knowledge bases for global audiences. Worked closely with engineering, product, operations, and Subject Matter Experts (SMEs) to translate complex technical processes into clear, accurate documentation. Additional experience in technical editing, knowledge management, documentation quality, and SEO content development.
 
 ## CORE SKILLS
 
-- **Technical Documentation:** DITA/XML, Structured Authoring, API Documentation, User Guides, Installation Guides, Knowledge Bases
-- **Tools & Platforms:** Confluence, Jira, Git/GitHub, Markdown, Snagit, Camtasia
-- **Development Methodologies:** Agile, SDLC, DDLC, Docs-as-Code
-- **Basic Programming & Web Technologies:** HTML, CSS
-- Translate and synthesize complex technical information into simple help articles for targeted, global audiences by understanding readers' requirements and anticipated questions.
-- Systematically collect data from stakeholders such as SMEs, PgMs, and cross-functional teams to document accurate, error-free, and easy-to-translate articles.
-- Developed content with visually appealing elements such as flow charts, accordions, image maps, infographics, and videos.
-- Completed sprint documentation with strong attention to detail under tight deadlines, with minimal TAT and supervision
+- **Technical Documentation:** Technical Writing, User Guides, Technical Manuals, SOPs, Installation Guides, Help Centers, Knowledge Bases, Product Specifications, Operational Playbooks.
+- **Documentation Management:** Knowledge Management, Content Quality Assurance, Technical Editing, Proofreading, Style Guide Compliance, Documentation Standards, Content Reuse
+- **Tools & Platforms:** Google CMS, Confluence, Jira, Git, GitHub Desktop, Visual Studio Code, Markdown, MkDocs, Material for MkDocs, WordPress, Snagit, Camtasia, Microsoft Office Suite, Google ticketing system (Buganizer)
+- **Adobe Creative Cloud:** Photoshop, Premiere Pro, and Acrobat
+- **Methodologies:** Agile, Software Development Life Cycle (SDLC), Documentation Development Life Cycle (DDLC), Docs-as-Code, Version Control
+- **Additional Skills:** Basic HTML and CSS, SEO Content Development, Technical Research, Cross-functional Collaboration.
+- **AI-assisted Tools:** ChatGPT, Claude, Perplexity AI, Google Gemini, NotebookLM
