@@ -1,7 +1,7 @@
 # SRSC Sekhar Maddala
 **Senior Technical Writer** | **Technical Documentation** | **Knowledge Management**
 
-Mob: +919491292918, +918919675287 |  [msrscsekhar@gmail.com](mailto:msrscsekhar@gmail.com) | [LinkedIn](https://www.linkedin.com/in/srsc-sekhar-maddala-613b5322/) | Hyderabad, Telangana, India
+Mob: +91 94912 92918, +91 89196 75287 |  [msrscsekhar@gmail.com](mailto:msrscsekhar@gmail.com) | [LinkedIn](https://www.linkedin.com/in/srsc-sekhar-maddala-613b5322/) | Hyderabad, Telangana, India
 
 
 ## PROFESSIONAL SUMMARY
@@ -40,10 +40,10 @@ July 2021 – October 2026
 
 August 2019 - June 2021
 
-- Developed SEO-focused e-commerce content, including product descriptions, category pages, buying guides, blogs and landing pages.
+- Developed SEO-focused e-commerce content, including product descriptions, category pages, buying guides, blogs, and landing pages.
 - Researched and wrote articles on technology, telecommunications, product launches, and industry updates.
 - Collaborated with SEO and content teams to align content with search intent, editorial requirements and brand guidelines.
-- Edited and optimised content to improve readability, relevance and consistency.
+- Edited and optimised content to improve readability, relevance, and consistency.
 
 ### Paraminfo  
 **SEO Content Writer**
