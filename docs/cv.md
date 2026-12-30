@@ -1,4 +1,4 @@
-                                         # SRSC Sekhar Maddala
+# SRSC Sekhar Maddala
 **Senior Technical Writer** | **Technical Documentation** | **Knowledge Management**
 Mob: +919491292918, +918919675287 |  [msrscsekhar@gmail.com](msrscsekhar@gmail.com) | [LinkedIn](https://www.linkedin.com/in/srsc-sekhar-maddala-613b5322/) | Hyderabad, Telangana, India
 
